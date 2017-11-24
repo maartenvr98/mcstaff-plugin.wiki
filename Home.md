@@ -6,3 +6,7 @@ Welcome to the mcstaff-plugin wiki!
   *Example: /mcstaff set api_key MySuperSecretApiKey*
 - /mcstaff reload
 
+
+*All commands are the same for both spigot and bungeecord*
+
+
